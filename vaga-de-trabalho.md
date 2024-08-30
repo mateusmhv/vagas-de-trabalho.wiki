@@ -28,3 +28,18 @@ Feedback e Avaliações:
 
 Após o processo seletivo, tanto candidatos quanto empresas podem fornecer feedback e avaliações para ajudar a melhorar a experiência na plataforma e auxiliar outros usuários na escolha de oportunidades e talentos.
 Emprego Fácil combina tecnologia de ponta com uma interface amigável para garantir que encontrar e contratar o emprego dos seus sonhos ou o candidato ideal seja uma experiência fluida e eficaz. Comece sua jornada profissional conosco e alcance novos patamares em sua carreira!
+
+
+
+
+| ID  | Descrição | Entrada | Saída|
+| ------------- | ------------- | ------------- | ------------- |
+| FR-01  | cadastro de ações sustentaveis  | nome, email, senha| conta de usuário criada |
+
+Criar uma tabela com os requisitos Não FUNCIONAIS do sistema, utilize o exemplo abaixo como sabe.
+
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+
